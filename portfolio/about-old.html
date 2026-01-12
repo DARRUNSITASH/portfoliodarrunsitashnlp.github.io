@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - My Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* About Page Specific Styles */
+        body {
+            background-color: #f0e6ff;
+        }
+
+        main {
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.1);
+        }
+
+        .about-wrapper {
+            padding: 3rem 2rem;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            margin-bottom: 0;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin: 0;
+        }
+
+        .about-section {
+            margin-bottom: 2.5rem;
+        }
+
+        .about-section h2 {
+            color: #667eea;
+            font-size: 1.8rem;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 0.75rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-section p {
+            font-size: 1rem;
+            line-height: 1.8;
+            color: #333;
+            margin-bottom: 1.25rem;
+        }
+
+        .about-section p:last-child {
+            margin-bottom: 0;
+        }
+
+        .strengths-list {
+            list-style: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .strengths-list li {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            font-weight: 500;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .strengths-list li:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+        }
+
+        .about-img {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            border-radius: 12px;
+            margin: 2rem 0;
+            border: 4px solid #667eea;
+        }
+
+        .education-timeline {
+            background: #f9f9f9;
+            padding: 2rem;
+            border-radius: 8px;
+            border-left: 5px solid #667eea;
+            margin-top: 2rem;
+        }
+
+        .timeline-item {
+            padding-bottom: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .timeline-item:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .timeline-item h3 {
+            color: #667eea;
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        .timeline-item .year {
+            color: #999;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .timeline-item p {
+            margin: 0.5rem 0 0 0;
+            color: #555;
+        }
+
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .cert-card {
+            background: #f9f9f9;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+
+        .cert-card h4 {
+            color: #667eea;
+            margin-bottom: 0.5rem;
+        }
+
+        .cert-card p {
+            font-size: 0.95rem;
+            color: #555;
+            margin: 0;
+            margin-bottom: 0.5rem;
+        }
+
+        .achievements-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .achievements-list li {
+            padding: 1rem;
+            margin: 0.75rem 0;
+            background: #f9f9f9;
+            border-left: 4px solid #667eea;
+            border-radius: 4px;
+            color: #555;
+        }
+            .about-wrapper {
+                padding: 2rem 1rem;
+            }
+
+            header h1 {
+                font-size: 2rem;
+            }
+
+            .strengths-list {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>About Me</h1>
+    </header>
+
+    <main>
+        <div class="about-wrapper">
+            <section class="about-section">
+                <h2>Career Objectives</h2>
+                <p style="font-size:1rem; line-height:1.7; color:#555;">
+                    Driven B.Tech Artificial Intelligence and Data Science student with a strong foundation in UI/UX design and real-world problem solving. Passionate about building innovative tech solutions that address practical challenges in healthcare, automation, and sustainability. Eager to apply my skills in dynamic projects and contribute meaningfully to both team and individual goals in the tech industry. Seeking opportunities to work on AI-driven solutions, IoT systems, and full-stack development.
+                </p>
+            </section>
+
+            <section class="about-section">
+                <h2>Core Competencies</h2>
+                <ul class="strengths-list">
+                    <li style="background:#667eea;">AI & Machine Learning - LLMs, Model Fine-tuning, Python-based ML Solutions</li>
+                    <li style="background:#764ba2;">Full Stack Development - MERN Stack, React, Node.js, IoT Integration</li>
+                    <li style="background:#667eea;">Data Science & Analytics - Power BI, Tableau, SQL, Statistical Analysis with Python</li>
+                    <li style="background:#764ba2;">UI/UX Design - Figma, Prototyping, Design Systems, User-Centric Solutions</li>
+                    <li style="background:#667eea;">Innovation & Patents - Smart Pill Water Bottle, Solar Panel Lock, IoT Solutions</li>
+                    <li style="background:#764ba2;">Entrepreneurship - Hackathon Winner, Startup Mela Finalist, Patent Filer</li>
+                </ul>
+            </section>
+
+            <section class="about-section">
+                <h2>Certifications & Qualifications</h2>
+                <div class="cert-grid">
+                    <div class="cert-card">
+                        <h4>B.Tech Artificial Intelligence & Data Science</h4>
+                        <p><strong>Institution:</strong> K. Ramakrishnan College of Technology (KRCT)</p>
+                        <p><strong>University:</strong> Anna University | <strong>CGPA:</strong> 7.87</p>
+                    </div>
+                    <div class="cert-card">
+                        <h4>Data Scientist Master Program</h4>
+                        <p><strong>Simplilearn</strong></p>
+                        <p>Comprehensive machine learning, statistics, and data analytics certification.</p>
+                    </div>
+                    <div class="cert-card">
+                        <h4>Tableau Desktop Specialist</h4>
+                        <p><strong>Tableau</strong></p>
+                        <p>Advanced data visualization and business intelligence dashboard creation.</p>
+                    </div>
+                    <div class="cert-card">
+                        <h4>Oracle Java Explorer Badge</h4>
+                        <p><strong>Oracle Cloud</strong></p>
+                        <p>7+ hours Java training with 100% score including OOPs and NetBeans.</p>
+                    </div>
+                    <div class="cert-card">
+                        <h4>Python for Data Science & ML</h4>
+                        <p><strong>Simplilearn & LetsUpgrade</strong></p>
+                        <p>Advanced Python with data analysis, machine learning, and practical implementations.</p>
+                    </div>
+                    <div class="cert-card">
+                        <h4>R for Data Science</h4>
+                        <p><strong>IBM/Simplilearn</strong></p>
+                        <p>Data wrangling, visualization, and statistical computing with R.</p>
+                    </div>
+                    <div class="cert-card">
+                        <h4>SQL Fundamentals Badge</h4>
+                        <p><strong>LetsUpgrade</strong></p>
+                        <p>Querying, database design, MySQL, Oracle, and MongoDB expertise.</p>
+                    </div>
+                    <div class="cert-card">
+                        <h4>Git & GitHub Bootcamp</h4>
+                        <p><strong>LetsUpgrade</strong></p>
+                        <p>Collaborative development, version control, and team workflows.</p>
+                    </div>
+                    <div class="cert-card">
+                        <h4>UI/UX Design Certifications</h4>
+                        <p><strong>Figma, Canva, Framer</strong></p>
+                        <p>User-centric design, prototyping, wireframing, and design systems.</p>
+                    </div>
+                    <div class="cert-card">
+                        <h4>Web & Mobile Development</h4>
+                        <p><strong>Flutter, Appsheet, Tailwind CSS</strong></p>
+                        <p>No-code/low-code mobile and web development skills.</p>
+                    </div>
+                    <div class="cert-card">
+                        <h4>UI/UX Internship</h4>
+                        <p><strong>Cognifyz Technologies</strong></p>
+                        <p>Hands-on experience in interface design and user-centric prototyping.</p>
+                    </div>
+                    <div class="cert-card">
+                        <h4>Web Development Internship</h4>
+                        <p><strong>Cognifyz Technologies</strong></p>
+                        <p>Frontend and backend web application development exposure.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="about-section">
+                <h2>Major Achievements & Awards</h2>
+                <ul class="achievements-list">
+                    <li><strong>Best Business Idea Winner - Startup Mela 7.0:</strong> ₹20,000 cash prize at St. Joseph's Institute of Management.</li>
+                    <li><strong>EDII-TN TNSI Hackathon Winner 2024:</strong> ₹1 Lakh grant; Top 5 among 25,000+ ideas.</li>
+                    <li><strong>HackXelerate'25 Top Finalist:</strong> Top 15 among 2000+ entries with AI Career Navigator.</li>
+                    <li><strong>German Utility Patent - Smart Pill Water Bottle:</strong> Patent filed for medication tracking IoT system.</li>
+                    <li><strong>Patent Published - Smart Sprinkler Irrigation System:</strong> IoT-based agricultural water management.</li>
+                    <li><strong>1st Prize - Annual Project Expo 2024:</strong> Portable Low-Cost Neonatal Incubator.</li>
+                    <li><strong>1st Place - Paper Presentation QUBE-IT 2K24:</strong> Smart Pill Bottle innovation presentation.</li>
+                    <li><strong>1st Place - Idea Spark TECHGYAN 2K25:</strong> Paper presentation competition winner.</li>
+                    <li><strong>Research Presentation - Umbilical Monitoring System:</strong> Peer-reviewed medical device innovation.</li>
+                    <li><strong>Patent Pending - Electromagnetic Solar Panel Lock:</strong> Advanced photovoltaic security system.</li>
+                </ul>
+            </section>
+
+            <section class="about-section">
+                <h2>Workshops & Training Programs</h2>
+                <div class="education-timeline">
+                    <div class="timeline-item">
+                        <h3>Cyber Warfare & Ethical Hacking Workshop</h3>
+                        <p class="year">3 Days | KRCT & Ozone Cyber Security, Kerala</p>
+                        <p>Cybersecurity tools, penetration testing, and digital defense strategies.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h3>IoT Using Python & Raspberry Pi</h3>
+                        <p class="year">IIT Madras - Mechanica 2024</p>
+                        <p>Connected systems with sensors, Python scripting, and microcontroller programming.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h3>E-Summit'24 - Entrepreneurship Masterclass</h3>
+                        <p class="year">2 Days | SASTRA University</p>
+                        <p>Startup ideation, pitching, business development, and investor relations.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h3>Full Stack Development Workshop - MERN Stack</h3>
+                        <p class="year">Kongunadu College of Engineering</p>
+                        <p>MongoDB, Express.js, React.js, Node.js for complete web applications.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h3>Data Visualization with Python</h3>
+                        <p class="year">LetsUpgrade</p>
+                        <p>Matplotlib, Seaborn, Plotly for compelling data insights and dashboards.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="about-section">
+                <h2>Personal Details</h2>
+                <div style="background: #f9f9f9; padding: 1.5rem; border-radius: 8px; margin-top: 1rem;">
+                    <p><strong>Name:</strong> Darrunsitash M</p>
+                    <p><strong>Father's Name:</strong> Muthukrishnan R</p>
+                    <p><strong>Date of Birth:</strong> 06.01.2006</p>
+                    <p><strong>Age:</strong> 19 Years</p>
+                    <p><strong>Gender:</strong> Male</p>
+                    <p><strong>Nationality:</strong> Indian</p>
+                    <p><strong>Languages:</strong> Tamil (Native), English (Fluent)</p>
+                    <p><strong>Location:</strong> Karumandapam, Trichy - 621112, Tamil Nadu, India</p>
+                </div>
+            </section>
+        </div>
+    </main>
+                <p style="font-weight:700; font-size:1.05rem;">AI Enthusiast | Innovator | Public Speaker | Head of Media Interaction - EDC | Passionate about Tech, Design & Problem-Solving | Research & Development</p>
+                <p>Passionate about entrepreneurship, innovation, and product development, I thrive on turning ideas into reality. From designing user-centric experiences to leveraging technology for impactful solutions, I love building products that solve real-world problems.</p>
+                <ul class="strengths-list" style="grid-template-columns: 1fr; margin-top:1rem;">
+                    <li style="background:#764ba2;">Product Innovation & Strategy</li>
+                    <li style="background:#667eea;">UI/UX Design</li>
+                    <li style="background:#764ba2;">Tech & Digital Solutions</li>
+                    <li style="background:#667eea;">Business & Growth Mindset</li>
+                </ul>
+                <p style="margin-top:1rem;">Driven by curiosity, adaptability, and the power of execution, I believe in creating products that not only work but inspire and impact. Let’s connect and build something great together!</p>
+            </section>
+
+            <section class="about-section">
+                <h2>Experience</h2>
+                <div class="education-timeline">
+                    <div class="timeline-item">
+                        <h3>YouTube — Streamer</h3>
+                        <p class="year">Jul 2025 - Present</p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <h3>Head Of Media Interaction — Entrepreneurship Development Cell, KRCT</h3>
+                        <p class="year">Oct 2023 - Present</p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <h3>Research & Development Intern — Research And Development Cell, KRCT</h3>
+                        <p class="year">Apr 2025 - Present</p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <h3>Web Development Intern — Cognifyz Technologies</h3>
+                        <p class="year">Feb 2025 - Mar 2025</p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <h3>UI/UX Intern</h3>
+                        <p class="year">Feb 2025 - Mar 2025</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="about-section">
+                <h2>Education</h2>
+                <div class="education-timeline">
+                    <div class="timeline-item">
+                        <h3>Campion Anglo-Indian Higher Secondary School</h3>
+                        <p class="year">(High School)</p>
+                        <p>Activities and societies: Basketball Team, NCC Navy Wing, Event Coordinator</p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <h3>K. Ramakrishnan College of Technology</h3>
+                        <p class="year">Bachelor of Technology (BTech), Artificial Intelligence</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+    </footer>
+</body>
+</html>
